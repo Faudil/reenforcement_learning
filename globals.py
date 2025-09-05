@@ -1,0 +1,5 @@
+GAMMA = 0.99
+LR = 5e-4
+TAU = 1e-3
+UPDATE_EVERY = 2
+BUFFER_SIZE = int(1e5)
